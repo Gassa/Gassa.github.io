@@ -143,15 +143,37 @@ h3.sub{font-family:var(--sans);font-size:16px;font-weight:700;color:var(--muted)
 .awards li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:24px;padding:12px 0}
 .awards time{font-family:var(--sans);font-size:15px;color:var(--muted);padding-top:2px}
 
-.contact{background:var(--ink);color:var(--sheet);border-top:0}
-.contact h2{color:var(--sheet)}
-.contact p{max-width:52ch;color:#C9D3DC}
+.contact{background:var(--ink);color:var(--sheet);border-top:0;padding:88px 0 64px}
+.contact h2{color:var(--sheet);font-size:clamp(34px,4.6vw,52px);margin-bottom:20px}
+.contact p{max-width:46ch;color:#C9D3DC}
+.mini{display:flex;height:18px;max-width:380px;margin-bottom:12px}
+.mini span{flex:1;border-top:2px solid #8C99A6;border-bottom:2px solid #8C99A6}
+.mini span:first-child{border-left:2px solid #8C99A6;border-radius:9px 0 0 9px}
+.mini .m1{background:var(--giemsa-3)} .mini .m2{background:var(--giemsa-2)} .mini .m3{background:var(--sheet)}
+.mini .m4{background:var(--giemsa)} .mini .m5{background:#B9A7D6}
+.mini .next{flex:1.4;border:2px dashed var(--giemsa-3);border-left:0;border-radius:0 9px 9px 0;background:transparent}
+.contact .mini-cap{font-family:var(--sans);font-size:14px;color:#8C99A6;margin-bottom:44px;max-width:380px;text-align:right}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:start}
+.avail{display:flex;align-items:center;gap:10px;font-family:var(--sans);font-size:16px;color:var(--giemsa-3);margin-top:24px}
+.avail i{width:10px;height:10px;border-radius:50%;background:#8FD6B0;box-shadow:0 0 0 4px rgba(143,214,176,.18)}
+.contact .actions{margin-top:28px}
 .contact .btn.solid{background:var(--sheet);color:var(--ink);border-color:var(--sheet)}
 .contact .btn.solid:hover{background:var(--giemsa-3);border-color:var(--giemsa-3)}
-.contact .btn.line{color:var(--sheet);border-color:#7E8C99}
-.contact .btn.line:hover{border-color:var(--sheet);color:var(--sheet)}
-.contact a:focus-visible{outline-color:var(--giemsa-3)}
-footer{background:var(--ink);color:#8C99A6;font-family:var(--sans);font-size:14px;padding:0 0 40px}
+.channels{list-style:none;border-top:1px solid #33475A}
+.channels li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid #33475A}
+.channels a,.channels .static{display:flex;flex-direction:column;gap:2px;color:var(--sheet);text-decoration:none;min-width:0}
+.channels .k{font-family:var(--sans);font-size:14px;color:#8C99A6}
+.channels .v{font-size:19px;overflow-wrap:anywhere}
+.channels a:hover .v{color:var(--giemsa-3);text-decoration:underline;text-underline-offset:4px}
+.copy{flex:none;font-family:var(--sans);font-size:14px;font-weight:700;background:transparent;color:var(--sheet);border:1.5px solid #5B6B7A;border-radius:999px;padding:6px 14px;cursor:pointer}
+.copy:hover{border-color:var(--sheet)}
+.contact a:focus-visible,.contact button:focus-visible{outline-color:var(--giemsa-3)}
+footer{background:var(--ink);color:#8C99A6;font-family:var(--sans);font-size:14px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 28px;padding:24px 0 40px;border-top:1px solid #33475A}
+.foot nav{display:flex;flex-wrap:wrap;gap:20px}
+footer a{color:#AFBBC6;text-decoration:none}
+footer a:hover{color:var(--sheet);text-decoration:underline}
+@media (max-width:820px){.contact-grid{grid-template-columns:1fr;gap:40px}}
 
 /* ---------- Responsive ---------- */
 @media (max-width:820px){
@@ -303,16 +325,41 @@ footer{background:var(--ink);color:#8C99A6;font-family:var(--sans);font-size:14p
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2>Let’s talk</h2>
-    <p>I am open to roles in clinical data science, pharmacoepidemiology and genomic medicine, in Canada and internationally, on site or hybrid. I work in English and French.</p>
-    <div class="actions">
-      <a class="btn solid" href="mailto:Moustapha.Gassama@uqat.ca">Email me</a>
-      <a class="btn line" href="https://www.linkedin.com/in/moustapha-gassama-ab6119244" rel="me noopener">Message me on LinkedIn</a>
-      <a class="btn line" href="https://github.com/Gassa" rel="me noopener">GitHub</a>
+    <div class="mini" aria-hidden="true"><span class="m1"></span><span class="m2"></span><span class="m3"></span><span class="m4"></span><span class="m5"></span><span class="next"></span></div>
+    <p class="mini-cap">The next band is still unwritten.</p>
+    <div class="contact-grid">
+      <div>
+        <h2>Let’s talk</h2>
+        <p>I am open to roles in clinical data science, pharmacoepidemiology and genomic medicine, in Canada and internationally, on site or hybrid. I work in English and French.</p>
+        <p class="avail"><i aria-hidden="true"></i>Available for new opportunities</p>
+        <div class="actions"><a class="btn solid" href="mailto:mous.gassama1@gmail.com">Email me</a></div>
+      </div>
+      <ul class="channels">
+        <li><a href="mailto:mous.gassama1@gmail.com"><span class="k">Email</span><span class="v">mous.gassama1@gmail.com</span></a><button class="copy" type="button" data-copy="mous.gassama1@gmail.com">Copy</button></li>
+        <li><a href="https://www.linkedin.com/in/moustapha-gassama-ab6119244" rel="me noopener"><span class="k">LinkedIn</span><span class="v">Moustapha Gassama</span></a></li>
+        <li><a href="https://orcid.org/0009-0008-9006-3924" rel="me noopener"><span class="k">ORCID</span><span class="v">0009-0008-9006-3924</span></a></li>
+        <li><a href="https://github.com/Gassa" rel="me noopener"><span class="k">GitHub</span><span class="v">github.com/Gassa</span></a></li>
+        <li><div class="static"><span class="k">Based in</span><span class="v">Quebec, Canada (Eastern Time)</span></div></li>
+      </ul>
     </div>
   </div>
 </section>
-<footer><div class="wrap">© 2026 Moustapha Gassama. Updated December 2026.</div></footer>
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Moustapha Gassama</span>
+    <nav aria-label="Footer"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="https://clinical-genomic.onrender.com/" rel="noopener">SenGenoScope</a></nav>
+    <a href="#">Back to top</a>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.getAttribute('data-copy');
+    var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},2000)};
+    if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){})}
+  });
+});
+</script>
 
 </body>
 </html>
