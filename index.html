@@ -173,6 +173,12 @@ footer{background:var(--ink);color:#8C99A6;font-family:var(--sans);font-size:14p
 .foot nav{display:flex;flex-wrap:wrap;gap:20px}
 footer a{color:#AFBBC6;text-decoration:none}
 footer a:hover{color:var(--sheet);text-decoration:underline}
+.roles{display:grid;grid-template-columns:1fr;gap:18px;margin:24px 0 4px}
+.roles h3{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--giemsa-3);margin-bottom:8px}
+.roles ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.roles li{font-family:var(--sans);font-size:15px;color:var(--sheet);border:1.5px solid #4A5D70;border-radius:999px;padding:5px 13px}
+.contact p.where-to{margin-top:20px;font-family:var(--sans);font-size:16px;color:#AFBBC6}
+.channels .addr{font-family:var(--sans);font-size:18px;letter-spacing:.01em}
 @media (max-width:820px){.contact-grid{grid-template-columns:1fr;gap:40px}}
 
 /* ---------- Responsive ---------- */
@@ -330,12 +336,19 @@ footer a:hover{color:var(--sheet);text-decoration:underline}
     <div class="contact-grid">
       <div>
         <h2>Let’s talk</h2>
-        <p>I am open to roles in clinical data science, pharmacoepidemiology and genomic medicine, in Canada and internationally, on site or hybrid. I work in English and French.</p>
+        <p>I am looking for roles where a clinical question meets data and rigorous methods.</p>
+        <div class="roles">
+          <div><h3>Public health, epidemiology and biostatistics</h3><ul><li>Epidemiologist</li><li>Biostatistician</li><li>Statistical scientist</li><li>Public health scientist</li></ul></div>
+          <div><h3>Pharma, drug safety and real-world evidence</h3><ul><li>Pharmacoepidemiologist</li><li>Real-world evidence scientist</li><li>Drug safety scientist</li><li>Clinical scientist</li></ul></div>
+          <div><h3>Clinical data science and medical AI</h3><ul><li>Clinical data scientist</li><li>Medical AI / applied scientist</li><li>Precision medicine scientist</li></ul></div>
+          <div><h3>Academic research</h3><ul><li>Postdoctoral fellow, medical AI</li><li>Research scientist</li></ul></div>
+        </div>
+        <p class="where-to">Canada, the United States and Europe. On site, hybrid or remote. I work in English and French.</p>
         <p class="avail"><i aria-hidden="true"></i>Available for new opportunities</p>
         <div class="actions"><a class="btn solid" href="mailto:mous.gassama1@gmail.com">Email me</a></div>
       </div>
       <ul class="channels">
-        <li><a href="mailto:mous.gassama1@gmail.com"><span class="k">Email</span><span class="v">mous.gassama1@gmail.com</span></a><button class="copy" type="button" data-copy="mous.gassama1@gmail.com">Copy</button></li>
+        <li><a href="mailto:mous.gassama1@gmail.com"><span class="k">Email</span><span class="v addr">mous.gassama1@gmail.com</span></a><button class="copy" type="button" data-copy="mous.gassama1@gmail.com">Copy</button></li>
         <li><a href="https://www.linkedin.com/in/moustapha-gassama-ab6119244" rel="me noopener"><span class="k">LinkedIn</span><span class="v">Moustapha Gassama</span></a></li>
         <li><a href="https://orcid.org/0009-0008-9006-3924" rel="me noopener"><span class="k">ORCID</span><span class="v">0009-0008-9006-3924</span></a></li>
         <li><a href="https://github.com/Gassa" rel="me noopener"><span class="k">GitHub</span><span class="v">github.com/Gassa</span></a></li>
