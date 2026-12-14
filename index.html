@@ -26,7 +26,7 @@
     {"@type": "CollegeOrUniversity", "name": "Université de Montpellier"},
     {"@type": "CollegeOrUniversity", "name": "Université de Poitiers"}
   ],
-  "knowsAbout": ["Pharmacoepidemiology", "Clinical genetics", "Biostatistics", "Machine learning", "Clinical trials", "Chronic pain", "Drug safety"],
+  "knowsAbout": ["Computational pharmacoepidemiology", "Pharmacogenomics", "Pharmacogenetics", "Epidemiology", "Health data science", "Pharmacoepidemiology", "Clinical genetics", "Biostatistics", "Machine learning", "Clinical trials", "Chronic pain", "Drug safety"],
   "sameAs": [
     "https://www.linkedin.com/in/moustapha-gassama-ab6119244",
     "https://orcid.org/0009-0008-9006-3924",
@@ -205,6 +205,16 @@ footer a:hover{color:var(--sheet);text-decoration:underline}
   .centro .pinch{height:18px;width:46px}
   .centro .pinch::before{top:0;bottom:0;left:11px;right:11px;border:0;border-left:2px solid var(--ink);border-right:2px solid var(--ink)}
 }
+.hero .lede{max-width:54ch}
+/* centromere: a real constriction */
+.centro .pinch::before{top:16px;bottom:16px;background:var(--giemsa-2)}
+.seg:has(+ .centro) .band{border-right:2px solid var(--ink);border-radius:0 16px 16px 0}
+.centro + .seg .band{border-left:2px solid var(--ink);border-radius:16px 0 0 16px}
+@media (max-width:640px){
+  .centro .pinch::before{top:0;bottom:0;left:16px;right:16px;background:var(--giemsa-2)}
+  .seg:has(+ .centro) .band{border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);border-radius:0 0 16px 16px}
+  .centro + .seg .band{border-left:2px solid var(--ink);border-top:2px solid var(--ink);border-radius:16px 16px 0 0}
+}
 </style>
 </head>
 <body>
@@ -224,7 +234,7 @@ footer a:hover{color:var(--sheet);text-decoration:underline}
   <main>
     <div class="hero">
       <h1>Moustapha Gassama</h1>
-      <p class="lede">I work where clinical genetics, pharmacoepidemiology and machine learning meet, building and testing models that predict how patients respond to their medications.</p>
+      <p class="lede">I work where clinical genetics, epidemiology, biostatistics and medical AI meet: from pharmacogenetics and pharmacogenomics to computational pharmacoepidemiology, I build and test models that predict how patients respond to their medications.</p>
       <p class="where">PhD candidate in health sciences, Université de Sherbrooke and Université du Québec en Abitibi-Témiscamingue. Based in Quebec, Canada.</p>
       <div class="actions">
         <a class="btn solid" href="#contact">Get in touch</a>
